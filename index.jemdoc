@@ -30,17 +30,17 @@ I am always looking for self-motivated students who are interested in pursuing a
 
 I am greatful to the wonderful students I have been collaborating with. It is an honor and great joy working with you😀
 
-Ph.D. Students: Haohua Duan, Shiming Wang, Wei Li, Fupei Chen, Hang Yin
+Ph.D. Students: Shiming Wang, Wei Li, Fupei Chen, Yutong Wu 
 
-Master Students: Zhe Ji, Borui Yang, Hangyu Ye
+Master Students: Borui Yang, Hangyu Ye
 
-Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Baidu, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Lecturer at Shanghai University)
+Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Baidu, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Assistant Professor at Shanghai University), Haohua Duan (TBD)
 
-Master Alumni: Shuang Zhang (Baidu), Weiting Li (Pinduoduo), Xi Yu (China Telecom)
+Master Alumni: Shuang Zhang (Baidu), Weiting Li (Pinduoduo), Xi Yu (China Telecom), Zhe Ji (Ant Group)
 
-Undergraduate Alumni: Lingdong Wang (Ph.D. student at UMass), Shufan Wang (graduated from EPFL), Guoqing Xin (TPLink at Shenzhen), Jiayu Xu, Jiaju Chen (Huawei at Shenzhen), Ningyi Liao (Ph.D. student at NTU), Jiahao Yu (Ph.D. student at Penn. State University), [https://dixiyao.github.io Dixi Yao] (Ph.D. student at the University of Toronto, supervised by [http://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]), Qiansiqi Hu (Master student at the Chinese University of Hong Kong), Hengyuan Xu (Master student at Fudan University), Kaiyuan Shi (Master student at Shanghai Jiao Tong University), Zedong Peng (Master student at Shanghai Jiao Tong University)
-
+Undergraduate Alumni: Lingdong Wang (Ph.D. student at UMass), Shufan Wang (graduated from EPFL), Guoqing Xin (TPLink at Shenzhen), Jiayu Xu, Jiaju Chen (Huawei at Shenzhen), Ningyi Liao (Ph.D. student at NTU), Jiahao Yu (Ph.D. student at Penn. State University), [https://dixiyao.github.io Dixi Yao] (Ph.D. student at the University of Toronto, supervised by [http://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]), Qiansiqi Hu (Master student at the Chinese University of Hong Kong), Hengyuan Xu (Master student at Fudan University), Kaiyuan Shi (Master student at Shanghai Jiao Tong University), Zedong Peng (Master student at Shanghai Jiao Tong University), Yicheng Zheng (Master student at Shanghai Jiao Tong University)
  
+
 == Teaching
 
 Spring 2021, 2023-2025: EE359 or AI3602 Data Mining
@@ -54,6 +54,8 @@ Fall 2019-2024: CS149 or CS0501 Data Structure and Algorithms
 Papers are organized by categories. \# represents for co-first authors. * stands for corresponding author(s).
 
 === Watermarking for AI
+
+\[TDSC' 25\] Wei Li; Borui Yang; Yujie Sun; Suyu Chen; Yuting Chen; Liyao Xiang*; ``Contextual and Natural Watermarking for Tracing Code Snippet Provenance," in IEEE Transactions on Dependable and Secure Computing (TDSC), Digital Object Identifier: 10.1109/TDSC.2025.3594599, 2025. (CCF-A)
 
 \[ACM MM' 24\] Zhe Ji; Qiansiqi Hu; Yicheng Zheng; Liyao Xiang*; Xinbing Wang; ``[https://dl.acm.org/doi/10.1145/3664647.3681544 A Principled Approach to Natural Language Watermarking]," in the ACM Multimedia (ACM MM), Melbourne, Australia, Oct. 28 - Nov. 1, 2024. (CCF-A) 
 

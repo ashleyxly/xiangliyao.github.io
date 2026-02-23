@@ -16,7 +16,7 @@ xiangliyao08 \[at\] sjtu \[dot\] edu \[dot\] cn\n
 ~~~
 
 == About Me
-I am an Associate Professor (tenured) at [https://www.cs.sjtu.edu.cn School of Computer Science 上海交通大学计算机学院] of [https://www.sjtu.edu.cn Shanghai Jiao Tong University]. I am also affiliated with [https://www.sii.edu.cn Shanghai Innovation Institute 上海创智学院]. I obtained my Ph.D. and master's degrees in [http://www.ece.utoronto.ca Department of Electrical and Computer Engineering] at [http://www.utoronto.ca University of Toronto]. My advisor is [https://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]. I received my B.S. degree from Shanghai Jiao Tong University majoring in Information Engineering.
+I am an Associate Professor (tenured) at [https://www.cs.sjtu.edu.cn School of Computer Science] of [https://www.sjtu.edu.cn Shanghai Jiao Tong University 上海交通大学计算机学院]. I am also affiliated with [https://www.sii.edu.cn Shanghai Innovation Institute 上海创智学院]. I obtained my Ph.D. and master's degrees in [http://www.ece.utoronto.ca Department of Electrical and Computer Engineering] at [http://www.utoronto.ca University of Toronto]. My advisor is [https://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]. I received my B.S. degree from Shanghai Jiao Tong University majoring in Information Engineering.
 
 My current research interests cover the intersected areas of security, privacy, machine learning, and mobile computing. Topics include AI security and privacy, data privacy, intelligent edge computing, etc. Particularly, I am interested in identifying fundamental security and privacy threats in AI systems and designing practical countermeasures.
 
@@ -53,7 +53,7 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 === Watermarking for AI
 
-\[ICLR' 26\] Borui Yang; Mingxuan Ma; Liyao Xiang*; Nan Chen; Xin Zhang; Linghe Kong; Xinghao Jiang; ``CodeGenGuard: A Robust Watermark for Code Generation Models," accepted in the 14th International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, April 23rd - 27th, 2026.
+\[ICLR' 26\] Borui Yang; Mingxuan Ma; Liyao Xiang*; Nan Chen; Xin Zhang; Linghe Kong; Xinghao Jiang; ``CodeGenGuard: A Robust Watermark for Code Generation Models," accepted in the 14th International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, April 23rd - 27th, 2026.(清华A类)
 
 \[TDSC' 25\] Wei Li; Borui Yang; Yujie Sun; Suyu Chen; Yuting Chen; Liyao Xiang*; ``Contextual and Natural Watermarking for Tracing Code Snippet Provenance," in IEEE Transactions on Dependable and Secure Computing (TDSC), Digital Object Identifier: 10.1109/TDSC.2025.3594599, 2025. (CCF-A)
 
@@ -63,7 +63,7 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 === Privacy for AI
 
-\[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts," accepted to The ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026.
+\[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts," accepted to The ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026. (CCF-A)
 
 \[CCS' 24\] Shiming Wang; Liyao Xiang*; Bowei Cheng; Zhe Ji; Tianran Sun; Xinbing Wang; ``[https://dl.acm.org/doi/10.1145/3658644.3690367 Curator Attack: When Blackbox Differential Privacy Auditing Loses Its Power]," in the ACM Conference on Computer and Communications Security (CCS), Salt Lake City, U.S.A., Oct. 14-18, 2024. (CCF-A)
 
@@ -165,9 +165,9 @@ CCF-蚂蚁科研基金项目，CCF-AFSGRF20200007，多方数据共享场景下�
 
 == Professional Services
 
-TPC for WWW 2026, AAAI 2025, ICDM 2024, KDD 2023, ICDM 2023, SDM 2023, ICDCS 2021, poster/demo session of INFOCOM 2019, IEEE MASS, IEEE GLOBECOM, IEEE CIC ICCC.
+TPC for AsiaCCS 2026, WWW 2026, AAAI 2025, ICDM 2024, KDD 2023, ICDM 2023, SDM 2023, ICDCS 2021, poster/demo session of INFOCOM 2019, IEEE MASS, IEEE GLOBECOM, IEEE CIC ICCC.
 
-Reviewer for Conference Manuscript Submissions: NeurIPS 2024, ICLR 2025
+Reviewer for Conference Manuscript Submissions: NeurIPS, ICLR, ICML
 
 Reviewer for Journal Manuscript Submissions: IEEE TIFS, IEEE TDSC, IEEE TMC, IEEE/ACM TON, IEEE Transactions on Services Computing, Multimedia Systems Springer Journals
 

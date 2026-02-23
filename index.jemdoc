@@ -16,11 +16,9 @@ xiangliyao08 \[at\] sjtu \[dot\] edu \[dot\] cn\n
 ~~~
 
 == About Me
-I am an Associate Professor (tenured) at [http://jhc.sjtu.edu.cn John Hopcroft Center for Computer Science] of [https://www.sjtu.edu.cn Shanghai Jiao Tong University]. I am also a faculty member of [http://iiot.sjtu.edu.cn/index_ch.html Intelligent Internet of Things] [http://iiot.sjtu.edu.cn/ (IIOT) Research Center]. I obtained my Ph.D. and master's degrees in [http://www.ece.utoronto.ca Department of Electrical and Computer Engineering] at [http://www.utoronto.ca University of Toronto], respectively in 2018 and 2015. My advisor is [http://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]. I received the B.S. degree from the [http://english.seiee.sjtu.edu.cn Department of
-Electronic Engineering] at [http://en.sjtu.edu.cn Shanghai Jiao Tong
-University] in 2012.
+I am an Associate Professor (tenured) at [https://www.cs.sjtu.edu.cn School of Computer Science 上海交通大学计算机学院] of [https://www.sjtu.edu.cn Shanghai Jiao Tong University]. I am also affiliated with [https://www.sii.edu.cn Shanghai Innovation Institute 上海创智学院]. I obtained my Ph.D. and master's degrees in [http://www.ece.utoronto.ca Department of Electrical and Computer Engineering] at [http://www.utoronto.ca University of Toronto]. My advisor is [https://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]. I received my B.S. degree from Shanghai Jiao Tong University majoring in Information Engineering.
 
-My current research interests cover the intersected areas of security, privacy, machine learning, and mobile computing. Topics include data privacy, security and privacy in data mining and machine learning, intelligent edge computing, etc. Particularly, I am interested in identifying fundamental security and privacy threats in machine learning systems, and designing practical countermeasures.
+My current research interests cover the intersected areas of security, privacy, machine learning, and mobile computing. Topics include AI security and privacy, data privacy, intelligent edge computing, etc. Particularly, I am interested in identifying fundamental security and privacy threats in AI systems and designing practical countermeasures.
 
 == Prospective Students
 
@@ -30,13 +28,12 @@ I am always looking for self-motivated students who are interested in pursuing a
 
 I am greatful to the wonderful students I have been collaborating with. It is an honor and great joy working with you😀
 
-Ph.D. Students: Shiming Wang, Wei Li, Fupei Chen, Yutong Wu 
+Ph.D. Students: Shiming Wang, Fupei Chen, Hang Yin, Yutong Wu, Mingxuan Ma, Lingzhe Wang 
 
-Master Students: Borui Yang, Hangyu Ye
+Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Tencent, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Assistant Professor at Shanghai University 上海大学), [https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm Haohua Duan] (Assistant Professor at East China University of Science and Technology 华东理工大学), Wei Li (Assistant Professor at Soochow University 苏州大学).
 
-Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Baidu, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Assistant Professor at Shanghai University), Haohua Duan (TBD)
+Master Alumni: Shuang Zhang (Baidu), Weiting Li (Pinduoduo), Xi Yu (China Telecom), Zhe Ji (Ant Group), Borui Yang (Trip.com Group Ltd), Hangyu Ye
 
-Master Alumni: Shuang Zhang (Baidu), Weiting Li (Pinduoduo), Xi Yu (China Telecom), Zhe Ji (Ant Group)
 
 Undergraduate Alumni: Lingdong Wang (Ph.D. student at UMass), Shufan Wang (graduated from EPFL), Guoqing Xin (TPLink at Shenzhen), Jiayu Xu, Jiaju Chen (Huawei at Shenzhen), Ningyi Liao (Ph.D. student at NTU), Jiahao Yu (Ph.D. student at Penn. State University), [https://dixiyao.github.io Dixi Yao] (Ph.D. student at the University of Toronto, supervised by [http://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]), Qiansiqi Hu (Master student at the Chinese University of Hong Kong), Hengyuan Xu (Master student at Fudan University), Kaiyuan Shi (Master student at Shanghai Jiao Tong University), Zedong Peng (Master student at Shanghai Jiao Tong University), Yicheng Zheng (Master student at Shanghai Jiao Tong University)
  
@@ -49,11 +46,14 @@ Spring 2019, 2020: EE226 [http://jhc.sjtu.edu.cn/public/courses/EE226 Big Data M
 
 Fall 2019-2024: CS149 or CS0501 Data Structure and Algorithms
 
+
 == Journal Articles and Conference Proceedings
 
 Papers are organized by categories. \# represents for co-first authors. * stands for corresponding author(s).
 
 === Watermarking for AI
+
+\[ICLR' 26\] Borui Yang; Mingxuan Ma; Liyao Xiang*; Nan Chen; Xin Zhang; Linghe Kong; Xinghao Jiang; ``CodeGenGuard: A Robust Watermark for Code Generation Models," accepted in the 14th International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, April 23rd - 27th, 2026.
 
 \[TDSC' 25\] Wei Li; Borui Yang; Yujie Sun; Suyu Chen; Yuting Chen; Liyao Xiang*; ``Contextual and Natural Watermarking for Tracing Code Snippet Provenance," in IEEE Transactions on Dependable and Secure Computing (TDSC), Digital Object Identifier: 10.1109/TDSC.2025.3594599, 2025. (CCF-A)
 
@@ -62,6 +62,8 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 \[IEEE S\&P' 24\] Borui Yang; Wei Li; Liyao Xiang*; Bo Li; ``[https://arxiv.org/pdf/2309.00860.pdf SrcMarker: Dual-Channel Source Code Watermarking via Scalable Code Transformations]," in the IEEE Symposium on Security and Privacy (IEEE S\&P), San Francisco, US, May 20-23, 2024. (CCF-A, acceptance rate: 14.9\%)
 
 === Privacy for AI
+
+\[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts," accepted to The ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026.
 
 \[CCS' 24\] Shiming Wang; Liyao Xiang*; Bowei Cheng; Zhe Ji; Tianran Sun; Xinbing Wang; ``[https://dl.acm.org/doi/10.1145/3658644.3690367 Curator Attack: When Blackbox Differential Privacy Auditing Loses Its Power]," in the ACM Conference on Computer and Communications Security (CCS), Salt Lake City, U.S.A., Oct. 14-18, 2024. (CCF-A)
 
@@ -146,6 +148,8 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 == Grants
 
+
+
 国家自然科学基金委员会面上项目，62272306 , 面向隐式表征的端-云协同数据安全技术， 2023.01-2026.12，主持
 
 华为-上海交通大学网络空间安全学院创新实验室合作项目，基于梯度分布的机器学习差分隐私算法研究技术项目（YBN2019105168-SOW15），主持
@@ -161,7 +165,7 @@ CCF-蚂蚁科研基金项目，CCF-AFSGRF20200007，多方数据共享场景下�
 
 == Professional Services
 
-TPC for AAAI 2025, ICDM 2024, KDD 2023, ICDM 2023, SDM 2023, ICDCS 2021, poster/demo session of INFOCOM 2019, IEEE MASS, IEEE GLOBECOM, IEEE CIC ICCC.
+TPC for WWW 2026, AAAI 2025, ICDM 2024, KDD 2023, ICDM 2023, SDM 2023, ICDCS 2021, poster/demo session of INFOCOM 2019, IEEE MASS, IEEE GLOBECOM, IEEE CIC ICCC.
 
 Reviewer for Conference Manuscript Submissions: NeurIPS 2024, ICLR 2025
 

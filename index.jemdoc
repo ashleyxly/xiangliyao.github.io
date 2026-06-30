@@ -28,14 +28,14 @@ I am always looking for self-motivated students who are interested in pursuing a
 
 I am greatful to the wonderful students I have been collaborating with. It is an honor and great joy working with you😀
 
-Ph.D. Students: Shiming Wang, Fupei Chen, Hang Yin, Yutong Wu, Mingxuan Ma, Lingzhe Wang 
+Ph.D. Students: Fupei Chen, Yutong Wu, Mingxuan Ma, Lingzhe Wang, Zewen Sun, Yingzhuo Wu
 
-Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Tencent, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Assistant Professor at Shanghai University 上海大学), [https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm Haohua Duan] (Assistant Professor at East China University of Science and Technology 华东理工大学), Wei Li (Assistant Professor at Soochow University 苏州大学).
+Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Tencent, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Assistant Professor at Shanghai University 上海大学), [https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm Haohua Duan] (Assistant Professor at East China University of Science and Technology 华东理工大学), Wei Li (Assistant Professor at Soochow University 苏州大学), Shiming Wang (Researcher at Shanghai AI Lab 浦江实验室).
 
-Master Alumni: Shuang Zhang (Baidu), Weiting Li (Pinduoduo), Xi Yu (China Telecom), Zhe Ji (Ant Group), Borui Yang (Trip.com Group Ltd), Hangyu Ye
+Master Alumni: Shuang Zhang (百度), Weiting Li (拼多多), Xi Yu (中国电信), Zhe Ji (蚂蚁集团), Borui Yang (携程), Hangyu Ye（小红书）
 
 
-Undergraduate Alumni: Lingdong Wang (Ph.D. student at UMass), Shufan Wang (graduated from EPFL), Guoqing Xin (TPLink at Shenzhen), Jiayu Xu, Jiaju Chen (Huawei at Shenzhen), Ningyi Liao (Ph.D. student at NTU), Jiahao Yu (Ph.D. student at Penn. State University), [https://dixiyao.github.io Dixi Yao] (Ph.D. student at the University of Toronto, supervised by [http://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]), Qiansiqi Hu (Master student at the Chinese University of Hong Kong), Hengyuan Xu (Master student at Fudan University), Kaiyuan Shi (Master student at Shanghai Jiao Tong University), Zedong Peng (Master student at Shanghai Jiao Tong University), Yicheng Zheng (Master student at Shanghai Jiao Tong University)
+Undergraduate Alumni: Lingdong Wang (Ph.D. student at UMass), Shufan Wang (graduated from EPFL), Guoqing Xin (TPLink at Shenzhen), Jiayu Xu, Jiaju Chen (Huawei at Shenzhen), Ningyi Liao (Ph.D. student at NTU), Jiahao Yu (Ph.D. student at Penn. State University), [https://dixiyao.github.io Dixi Yao] (Ph.D. student at the University of Toronto, supervised by [http://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]), Qiansiqi Hu (Master student at the Chinese University of Hong Kong), Hengyuan Xu (Master student at Fudan University), Kaiyuan Shi (Master student at Shanghai Jiao Tong University), Zedong Peng (Master student at Shanghai Jiao Tong University), Yicheng Zheng (Master student at Shanghai Jiao Tong University), etc.
  
 
 == Teaching
@@ -44,16 +44,18 @@ Spring 2021, 2023-2025: EE359 or AI3602 Data Mining
 
 Spring 2019, 2020: EE226 [http://jhc.sjtu.edu.cn/public/courses/EE226 Big Data Mining]
 
-Fall 2019-2024: CS149 or CS0501 Data Structure and Algorithms
+Spring 2026, Fall 2019-2024: CS149 or CS0501 Data Structure and Algorithms
 
 
-== Journal Articles and Conference Proceedings
+== Selected Journal Articles and Conference Proceedings
 
 Papers are organized by categories. \# represents for co-first authors. * stands for corresponding author(s).
 
 === Watermarking for AI
 
-\[ICLR' 26\] Borui Yang; Mingxuan Ma; Liyao Xiang*; Nan Chen; Xin Zhang; Linghe Kong; Xinghao Jiang; ``CodeGenGuard: A Robust Watermark for Code Generation Models," accepted in the 14th International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, April 23rd - 27th, 2026.(清华A类)
+\[Usenix Security' 26\] Haohua Duan; Liyao Xiang*; Xin Zhang; Baochun Li; and Bo Li; ``PVMark: Enabling Public Verifiability for LLM Watermarking Schemes," in the Proceeding of the 35th Usenix Security Symposium (Usenix Security), Baltimore, MD, USA, August 12-14th, 2026. (CCF-A)
+
+\[ICLR' 26\] Borui Yang; Mingxuan Ma; Liyao Xiang*; Nan Chen; Xin Zhang; Linghe Kong; Xinghao Jiang; ``CodeGenGuard: A Robust Watermark for Code Generation Models," in the 14th International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, April 23rd - 27th, 2026.(CCF-A)
 
 \[TDSC' 25\] Wei Li; Borui Yang; Yujie Sun; Suyu Chen; Yuting Chen; Liyao Xiang*; ``Contextual and Natural Watermarking for Tracing Code Snippet Provenance," in IEEE Transactions on Dependable and Secure Computing (TDSC), Digital Object Identifier: 10.1109/TDSC.2025.3594599, 2025. (CCF-A)
 
@@ -63,7 +65,7 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 === Privacy for AI
 
-\[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts," accepted to The ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026. (CCF-A)
+\[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts," in the Proceeding of the ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026. (CCF-A)
 
 \[CCS' 24\] Shiming Wang; Liyao Xiang*; Bowei Cheng; Zhe Ji; Tianran Sun; Xinbing Wang; ``[https://dl.acm.org/doi/10.1145/3658644.3690367 Curator Attack: When Blackbox Differential Privacy Auditing Loses Its Power]," in the ACM Conference on Computer and Communications Security (CCS), Salt Lake City, U.S.A., Oct. 14-18, 2024. (CCF-A)
 
@@ -91,7 +93,7 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 \[ICDCS'20\] Liyao Xiang*; Lingdong Wang; Shufan Wang; Baochun Li; ``[papers/icdcs-20.pdf Achieving Consensus in Privacy-Preserving Decentralized Learning]," in Proc. IEEE International Conference on Distributed Computing Systems (ICDCS), Singapore, July 8 - 10, 2020. (CCF-B)
 
-\[ICLR'20\] Liyao Xiang; Hao Zhang; Haotian Ma; Yifan Zhang; Jie Ren; Quanshi Zhang*; ``[papers/iclr-20.pdf Interpretable Complex-Valued Neural Networks for Privacy Protection]," in Proc. International Conference on Learning Representations (ICLR), Addis Ababa, Ethiopia, April 26-30, 2020.(清华A类)
+\[ICLR'20\] Liyao Xiang; Hao Zhang; Haotian Ma; Yifan Zhang; Jie Ren; Quanshi Zhang*; ``[papers/iclr-20.pdf Interpretable Complex-Valued Neural Networks for Privacy Protection]," in Proc. International Conference on Learning Representations (ICLR), Addis Ababa, Ethiopia, April 26-30, 2020.(CCF-A)
 
 \[INFOCOM'19\] Liyao Xiang*; Jingbo Yang; Baochun Li; ``[papers/infocom-19.pdf Differentially-Private Deep Learning from an Optimization Perspective]," in Proc. IEEE International Conference on Computer Communications (INFOCOM), Paris, France, April 29-May 2, 2019. [slides/infocom-19.pdf Slides] (CCF-A)
 

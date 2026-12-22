@@ -40,7 +40,7 @@ Undergraduate Alumni: Lingdong Wang (Ph.D. student at UMass), Shufan Wang (gradu
 
 == Teaching
 
-Spring 2021, 2023-2025: EE359 or AI3602 Data Mining
+Spring 2021, 2023-2025, Fall 2025-2026: EE359 or AI3602 Data Mining
 
 Spring 2019, 2020: EE226 [http://jhc.sjtu.edu.cn/public/courses/EE226 Big Data Mining]
 
@@ -51,7 +51,13 @@ Spring 2026, Fall 2019-2024: CS149 or CS0501 Data Structure and Algorithms
 
 Papers are organized by categories. \# represents for co-first authors. * stands for corresponding author(s).
 
-=== Watermarking for AI
+=== AI Provenance
+
+\[ICLR' 27\] Zewen Sun; Qian Jiang; Liyao Xiang*; Lingzhe Wang; Mingxuan Ma; Li Zhiyuan; "WaterMoE: Expert-Routing-based Watermarking for High Fidelity and Efficiency," accepted in the Proceeding of the 15th International Conference on Learning Representations (ICLR), California, April 26-30, 2027.
+
+\[ICLR' 27\] Zewen Sun; Zhao Tongyang; Liyao Xiang*; Mingxuan Ma; Lingzhe Wang; Li Zhiyuan; "Alleviating Semantic Narrowing in LLM Watermarking with Hamming-Neighborhood Acceptance," accepted in the Proceeding of the 15th International Conference on Learning Representations (ICLR), California, April 26-30, 2027.
+
+\[ICLR' 27\] Lingzhe Wang; Li Zhiyuan; Liyao Xiang*; Zewen Sun; Wei Li; Zimu Wang; Weidong Qiu; "Resolving Score-Ordering Reversal in Watermarked Text: An Asymmetric Two-Sided Test for LLM Text Detection," accepted in the Proceeding of the 15th International Conference on Learning Representations (ICLR), California, April 26-30, 2027.
 
 \[Usenix Security' 26\] Haohua Duan; Liyao Xiang*; Xin Zhang; Baochun Li; and Bo Li; ``PVMark: Enabling Public Verifiability for LLM Watermarking Schemes," in the Proceeding of the 35th Usenix Security Symposium (Usenix Security), Baltimore, MD, USA, August 12-14th, 2026. (CCF-A)
 
@@ -64,6 +70,10 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 \[IEEE S\&P' 24\] Borui Yang; Wei Li; Liyao Xiang*; Bo Li; ``[https://arxiv.org/pdf/2309.00860.pdf SrcMarker: Dual-Channel Source Code Watermarking via Scalable Code Transformations]," in the IEEE Symposium on Security and Privacy (IEEE S\&P), San Francisco, US, May 20-23, 2024. (CCF-A, acceptance rate: 14.9\%)
 
 === Privacy for AI
+
+\[ICLR' 27\] Ganwen Zhang; Liyao Xiang*; Weidong Qiu*; "Scale-Calibrated Preconditioning for Layer-Wise Clipping under Differential Privacy," accepted in the Proceeding of the 15th International Conference on Learning Representations (ICLR), California, April 26-30, 2027.
+
+\[INFOCOM' 27\] Yingzhuo Wu; Liyao Xiang*; "RASP: Rank- And Scale-adaptive Privatization For Split Fine-Tuning Language Models," accepted in Proc. IEEE International Conference on Computer Communications (INFOCOM), Honolulu, Hawaii, USA, May 24-27, 2027. 
 
 \[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts," in the Proceeding of the ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026. (CCF-A)
 

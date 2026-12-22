@@ -18,7 +18,7 @@ xiangliyao08 \[at\] sjtu \[dot\] edu \[dot\] cn\n
 == About Me
 I am an Associate Professor (tenured) at [https://www.cs.sjtu.edu.cn School of Computer Science] of [https://www.sjtu.edu.cn Shanghai Jiao Tong University 上海交通大学计算机学院]. I am also affiliated with [https://www.sii.edu.cn Shanghai Innovation Institute 上海创智学院]. I obtained my Ph.D. and master's degrees in [http://www.ece.utoronto.ca Department of Electrical and Computer Engineering] at [http://www.utoronto.ca University of Toronto]. My advisor is [https://iqua.ece.toronto.edu/bli/ Prof. Baochun Li]. I received my B.S. degree from Shanghai Jiao Tong University majoring in Information Engineering.
 
-My current research interests cover the intersected areas of security, privacy, machine learning, and mobile computing. Topics include AI security and privacy, data privacy, intelligent edge computing, etc. Particularly, I am interested in identifying fundamental security and privacy threats in AI systems and designing practical countermeasures.
+My current research interests lie in the intersected area of AI and security/privacy, with a focus on performance. Topics include AI provenance, data privacy, intelligent edge computing, etc. Particularly, I am interested in identifying fundamental security and privacy threats in AI systems and designing practical countermeasures.
 
 == Prospective Students
 
@@ -59,11 +59,11 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 \[ICLR' 27\] Lingzhe Wang; Li Zhiyuan; Liyao Xiang*; Zewen Sun; Wei Li; Zimu Wang; Weidong Qiu; "Resolving Score-Ordering Reversal in Watermarked Text: An Asymmetric Two-Sided Test for LLM Text Detection," accepted in the Proceeding of the 15th International Conference on Learning Representations (ICLR), California, April 26-30, 2027.
 
-\[Usenix Security' 26\] Haohua Duan; Liyao Xiang*; Xin Zhang; Baochun Li; and Bo Li; ``PVMark: Enabling Public Verifiability for LLM Watermarking Schemes," in the Proceeding of the 35th Usenix Security Symposium (Usenix Security), Baltimore, MD, USA, August 12-14th, 2026. (CCF-A)
+\[Usenix Security' 26\] Haohua Duan; Liyao Xiang*; Xin Zhang; Baochun Li; and Bo Li; ``[https://arxiv.org/abs/2510.26274 PVMark: Enabling Public Verifiability for LLM Watermarking Schemes]," in the Proceeding of the 35th Usenix Security Symposium (Usenix Security), Baltimore, MD, USA, August 12-14th, 2026. (CCF-A)
 
-\[ICLR' 26\] Borui Yang; Mingxuan Ma; Liyao Xiang*; Nan Chen; Xin Zhang; Linghe Kong; Xinghao Jiang; ``CodeGenGuard: A Robust Watermark for Code Generation Models," in the 14th International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, April 23rd - 27th, 2026.(CCF-A)
+\[ICLR' 26\] Borui Yang; Mingxuan Ma; Liyao Xiang*; Nan Chen; Xin Zhang; Linghe Kong; Xinghao Jiang; ``[https://openreview.net/forum?id=UQZ0Y0dbP9 CodeGenGuard: A Robust Watermark for Code Generation Models]," in the 14th International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, April 23rd - 27th, 2026.(CCF-A)
 
-\[TDSC' 25\] Wei Li; Borui Yang; Yujie Sun; Suyu Chen; Yuting Chen; Liyao Xiang*; ``Contextual and Natural Watermarking for Tracing Code Snippet Provenance," in IEEE Transactions on Dependable and Secure Computing (TDSC), Digital Object Identifier: 10.1109/TDSC.2025.3594599, 2025. (CCF-A)
+\[TDSC' 25\] Wei Li; Borui Yang; Yujie Sun; Suyu Chen; Yuting Chen; Liyao Xiang*; ``[https://ieeexplore.ieee.org/document/11106704 Contextual and Natural Watermarking for Tracing Code Snippet Provenance]," in IEEE Transactions on Dependable and Secure Computing (TDSC), Digital Object Identifier: 10.1109/TDSC.2025.3594599, 2025. (CCF-A)
 
 \[ACM MM' 24\] Zhe Ji; Qiansiqi Hu; Yicheng Zheng; Liyao Xiang*; Xinbing Wang; ``[https://dl.acm.org/doi/10.1145/3664647.3681544 A Principled Approach to Natural Language Watermarking]," in the ACM Multimedia (ACM MM), Melbourne, Australia, Oct. 28 - Nov. 1, 2024. (CCF-A) 
 
@@ -75,7 +75,7 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 \[INFOCOM' 27\] Yingzhuo Wu; Liyao Xiang*; "RASP: Rank- And Scale-adaptive Privatization For Split Fine-Tuning Language Models," accepted in Proc. IEEE International Conference on Computer Communications (INFOCOM), Honolulu, Hawaii, USA, May 24-27, 2027. 
 
-\[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts," in the Proceeding of the ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026. (CCF-A)
+\[WWW '26\] Hangyu Ye; Liyao Xiang*; Naixuan Huang; Dongyue Yu; Lijun Zhang; Gang Wang; ``[https://dl.acm.org/doi/10.1145/3774904.3792549 PrivSniffer: Graph-based Contextual Privacy Leakage Detection for User-Generated Texts]," in the Proceeding of the ACM Web Conference (WWW), Dubai, United Arab Emirates, April 13-17, 2026. (CCF-A)
 
 \[CCS' 24\] Shiming Wang; Liyao Xiang*; Bowei Cheng; Zhe Ji; Tianran Sun; Xinbing Wang; ``[https://dl.acm.org/doi/10.1145/3658644.3690367 Curator Attack: When Blackbox Differential Privacy Auditing Loses Its Power]," in the ACM Conference on Computer and Communications Security (CCS), Salt Lake City, U.S.A., Oct. 14-18, 2024. (CCF-A)
 
@@ -177,7 +177,7 @@ CCF-蚂蚁科研基金项目，CCF-AFSGRF20200007，多方数据共享场景下�
 
 == Professional Services
 
-TPC for AsiaCCS 2026, WWW 2026, AAAI 2025, ICDM 2024, KDD 2023, ICDM 2023, SDM 2023, ICDCS 2021, poster/demo session of INFOCOM 2019, IEEE MASS, IEEE GLOBECOM, IEEE CIC ICCC.
+TPC for Usenix Security 2027, AsiaCCS 2026, WWW 2026, AAAI 2025, ICDM 2024, KDD 2023, ICDM 2023, SDM 2023, ICDCS 2021, poster/demo session of INFOCOM 2019, IEEE MASS, IEEE GLOBECOM, IEEE CIC ICCC.
 
 Reviewer for Conference Manuscript Submissions: NeurIPS, ICLR, ICML
 

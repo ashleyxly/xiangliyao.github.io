@@ -30,7 +30,7 @@ I am greatful to the wonderful students I have been collaborating with. It is an
 
 Ph.D. Students: Fupei Chen, Yutong Wu, Mingxuan Ma, Lingzhe Wang, Zewen Sun, Yingzhuo Wu
 
-Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Tencent, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Assistant Professor at Shanghai University 上海大学), [https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm Haohua Duan] (Assistant Professor at East China University of Science and Technology 华东理工大学), Wei Li (Assistant Professor at Soochow University 苏州大学), Shiming Wang (Researcher at Shanghai AI Lab 浦江实验室).
+Ph.D. Alumni: Hui Xu (Alogrithm Engineer at Tencent, co-supervised), [https://chaos-yang.github.io/yangjungang.github.io/ Jungang Yang] (Assistant Professor at Shanghai University 上海大学), [https://cise.ecust.edu.cn/_t250/2011/0615/c7766a55144/page.htm Haohua Duan] (Assistant Professor at East China University of Science and Technology 华东理工大学), [https://web.suda.edu.cn/jsjkx/lw/list.psp Wei Li] (Assistant Professor at Soochow University 苏州大学), Shiming Wang (Researcher at Ant group 蚂蚁集团).
 
 Master Alumni: Shuang Zhang (百度), Weiting Li (拼多多), Xi Yu (中国电信), Zhe Ji (蚂蚁集团), Borui Yang (携程), Hangyu Ye（小红书）
 
@@ -71,7 +71,7 @@ Papers are organized by categories. \# represents for co-first authors. * stands
 
 === Privacy for AI
 
-\[ICLR' 27\] Ganwen Zhang; Liyao Xiang*; Weidong Qiu*; "Scale-Calibrated Preconditioning for Layer-Wise Clipping under Differential Privacy," accepted in the Proceeding of the 15th International Conference on Learning Representations (ICLR), California, April 26-30, 2027.
+\[ICLR' 27\] Ganwen Zhang; Liyao Xiang\*; Weidong Qiu\*; "Scale-Calibrated Preconditioning for Layer-Wise Clipping under Differential Privacy," accepted in the Proceeding of the 15th International Conference on Learning Representations (ICLR), California, April 26-30, 2027.
 
 \[INFOCOM' 27\] Yingzhuo Wu; Liyao Xiang*; "RASP: Rank- And Scale-adaptive Privatization For Split Fine-Tuning Language Models," accepted in Proc. IEEE International Conference on Computer Communications (INFOCOM), Honolulu, Hawaii, USA, May 24-27, 2027. 
 
